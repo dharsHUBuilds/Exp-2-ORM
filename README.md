@@ -1,4 +1,4 @@
-# Ex01 Django ORM Web Application
+# Ex02 Django ORM Web Application
 ## Date: 05.12.2026
 ## Name: Dharshan V
 ## Ref.No: 26018159
@@ -23,6 +23,7 @@ Execute Django admin and create details for 10 books
 ## PROGRAM
 
 models.py
+
 [
 from django.db import models
 from django.contrib import admin
@@ -36,6 +37,7 @@ class CarAdmin(admin.ModelAdmin):
 ]
 
 admin.py
+
 [
 from django.contrib import admin
 from .models import Car,CarAdmin
